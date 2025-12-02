@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/carrinho.css">
+    <link rel="icon" href="/img/Logo.png" type="image/x-icon">
+    <title>Carrinho - Berry Wine Store</title>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="logo-area">
+                <img src="/img/Logo.png" alt="Berry Wine Store Logo" class="logo">
+                </div>
+            <a href="/Home/home.html" class="back-button">< VOLTAR</a>
+        </div>
+
+        <div class="main-content">
+            <header class="cart-header">
+                <h1>CARRINHO</h1>
+                <div class="menu-icon">...</div>
+            </header>
+
+            <div class="cart-items">
+                <div class="item">
+                    <img src="/img/vinhoAurora.png" alt="Vinho Tinto Aurora 500ml" class="item-image">
+                    <div class="item-details">
+                        <p class="item-name">Vinho Tinto Aurora 500ml</p>
+                        <p class="item-price">R$ 60,00</p>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <hr>
+
+                <div class="item">
+                    <img src="/img/vinhoTiwen.png" alt="Vinho Tinto de Mesa Bordô Tiwen 500ml" class="item-image">
+                    <div class="item-details">
+                        <p class="item-name">Vinho Tinto de Mesa Bordô Tiwen 500ml</p>
+                        <p class="item-price">R$ 89,00</p>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <hr>
+            </div>
+
+            <footer class="cart-footer">
+                <div class="coupon-area">
+                    <label for="coupon-input">Insira seu Cupom:</label>
+                    <input type="text" id="coupon-input" class="coupon-input">
+                </div>
+                <button class="checkout-button">Finalizar Compra</button>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>

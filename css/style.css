@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+body {
+    font-family: 'Inconsolata', 'Inter', Arial;
+    background-image: url("/img/fundo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.login-box-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-content {
+    width: 509px;
+    height: 685px;
+    border-radius: 40px;
+    background-color: #611938;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    box-shadow: 0 4px 10px rgba( 0, 0, 0, 0.4);
+}
+
+.email-input {
+    width: 356px;
+    height: 63px;
+    border-radius: 35px;
+    border: none;
+    background-color: white;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    box-shadow: 0 4px 10px rgba( 0, 0, 0, 0.4);
+}
+
+.password-input {
+    width: 356px;
+    height: 63px;
+    border-radius: 35px;
+    border: none;
+    background-color: white;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    box-shadow: 0 4px 10px rgba( 0, 0, 0, 0.4);
+}
+
+.username-input {
+    width: 356px;
+    height: 63px;
+    border-radius: 35px;
+    border: none;
+    background-color: white;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    box-shadow: 0 4px 10px rgba( 0, 0, 0, 0.4);
+}
+
+.login-btn {
+    width: 252px;
+    height: 73px;
+    border-radius: 50px;
+    border: none;
+    background-color: #791978;
+    margin-top: 50px;
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 4px 10px rgba( 0, 0, 0, 0.4);
+    cursor: pointer;
+}
+
+.logo-png {
+    width: 100%;
+    height: 90%;
+}
+
+.img-produtos {
+    width: 215.08px;
+    height: 215.08px;
+    object-fit: contain;  
+    display: block;
+
+}
+
+.forget-pass {
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    color: #00000050;
+}
+
+.esquerda {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.direita {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.meio {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-btn {
+    background-color: #611938;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    height: 30%;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 150px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-bottom: 30px;
+    padding: 20px;
+    align-items: center;
+}
+
+.produto {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #611938;
+    color: white;
+    border-radius: 20px;
+    padding: 1.5rem;
+    padding-top: 3em;
+    padding-bottom: 0.5em;
+    height: 380px;
+    box-shadow: 10px 10px 10px rgba(109,34,55,0.25);
+    transition: transform 0.3s ease;
+}
+
+.produto h3 {
+    font-size: 28px;
+    font-weight: 300;
+    min-height: 60px;
+}
+
+.produto p {
+    font-size: 32px;
+    font-weight: 300;
+    margin: 0;
+}
+
+.link {
+    color: white;
+}
+
+.meio h1 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+#carrinho {
+    height: 15px;
+    width: auto;
+}
